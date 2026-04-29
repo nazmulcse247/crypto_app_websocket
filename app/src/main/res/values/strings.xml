@@ -1,0 +1,16 @@
+
+<resources>
+<string name="app_name">crypto_app_websocket</string>
+<!-- TODO: Remove or change this placeholder text -->
+<string name="hello_blank_fragment">Hello blank fragment</string>
+<string name="default_error">An error occurred, try again later.</string>
+<string name="crypto_icon">crypto_icon</string>
+<string name="search_icon">search_icon</string>
+<string name="search">Search</string>
+<string name="back_button">back_button</string>
+<string name="high_24h">24h High</string>
+<string name="market_cap">Market Cap</string>
+<string name="volume">Volume</string>
+<string name="low_24h">24h Low</string>
+<string name="app_icon">app_icon</string>
+</resources>
